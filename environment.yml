@@ -15,5 +15,6 @@ dependencies:
   - openpyxl
   - polars
   - fastexcel
+  - pip
 
 
