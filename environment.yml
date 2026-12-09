@@ -1,0 +1,19 @@
+name: bulk-deconv-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas
+  - seaborn
+  - matplotlib
+  - scanpy
+  - numpy
+  - scipy
+  - scikit-learn
+  - pytest
+  - ipython
+  - openpyxl
+  - polars
+  - fastexcel
+
+
